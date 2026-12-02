@@ -1,6 +1,6 @@
 {
- "berechnet_utc": "2026-12-02 08:49:34",
- "datenstand_utc": "2026-12-02 08:49:04",
+ "berechnet_utc": "2026-12-02 17:50:02",
+ "datenstand_utc": "2026-12-02 17:49:27",
  "hinweis": "Sessions nach CME-Zeit, Handelstag 18:00 ET bis 17:00 ET (BTC: 00:00 UTC). Alle Zeitangaben mit Jahr.",
  "operationalisierungen": {
   "swing_spanne": "Ein Swing Point gilt als markant, wenn er das Extrem einer Formation aus 2 Bars links und rechts ist (bei der Fib-Range 3 Bars, weil eine Range groebere Swings braucht als eine Liquiditaets-Reihe; auf Tages- und Wochenkerzen 2). Tag 3 sagt nur 'nur markante Swing Points, der Rest ist Noise' und nennt keine Zahl.",
@@ -119,9 +119,9 @@
   }
  ],
  "nq": {
-  "preis": 27298.25,
-  "letzte_bar_et": "2026-12-02 03:30",
-  "datenende_utc": "2026-12-02 08:39",
+  "preis": 27504.5,
+  "letzte_bar_et": "2026-12-02 12:30",
+  "datenende_utc": "2026-12-02 17:39",
   "handelstag": "2026-12-02",
   "handelstag_hat_kerzen": true,
   "markt_geschlossen": null,
@@ -136,8 +136,8 @@
    "asia_low": 27273.5,
    "london_high": 27360.75,
    "london_low": 27233.75,
-   "ny_am_high": null,
-   "ny_am_low": null
+   "ny_am_high": 27553.0,
+   "ny_am_low": 27239.0
   },
   "level_status": {
    "pdh": {
@@ -181,9 +181,11 @@
    },
    "asia_high": {
     "level": 27540.5,
-    "status": "unberuehrt",
-    "status_5m": "unberuehrt",
-    "status_seit_entstehung": "unberuehrt"
+    "status": "sweep",
+    "sweep_et": "2026-12-02 09:30",
+    "status_5m": "sweep",
+    "sweep_et_5m": "2026-12-02 09:50",
+    "status_seit_entstehung": "sweep"
    },
    "asia_low": {
     "level": 27273.5,
@@ -195,12 +197,26 @@
    },
    "london_high": {
     "level": 27360.75,
+    "status": "body_close",
+    "zeit_et": "2026-12-02 06:30",
+    "status_5m": "body_close",
+    "zeit_et_5m": "2026-12-02 06:45",
+    "status_seit_entstehung": "body_close"
+   },
+   "london_low": {
+    "level": 27233.75,
     "status": "unberuehrt",
     "status_5m": "unberuehrt",
     "status_seit_entstehung": "unberuehrt"
    },
-   "london_low": {
-    "level": 27233.75,
+   "ny_am_high": {
+    "level": 27553.0,
+    "status": "unberuehrt",
+    "status_5m": "unberuehrt",
+    "status_seit_entstehung": "unberuehrt"
+   },
+   "ny_am_low": {
+    "level": 27239.0,
     "status": "unberuehrt",
     "status_5m": "unberuehrt",
     "status_seit_entstehung": "unberuehrt"
@@ -210,15 +226,97 @@
   "pm_monat": "2026-11",
   "pw_woche_ab": "2026-11-23",
   "heute_bisher": {
-   "high": 27544.25,
+   "high": 27553.0,
    "low": 27233.75,
    "open": 27481.0,
-   "close": 27298.25
+   "close": 27504.5
   },
-  "heute_high_zeit_et": "2026-12-01 19:55",
+  "heute_high_zeit_et": "2026-12-02 09:55",
   "heute_low_zeit_et": "2026-12-02 02:10",
-  "po3_form": "OHLC (bearische Manipulation zuerst nach oben)",
-  "stacked_po3": null,
+  "po3_form": "OLHC (bullische Manipulation zuerst nach unten)",
+  "stacked_po3": {
+   "kerzen": [
+    {
+     "kerze": "09:30",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "1h-FVG 27298.75-27336.5",
+      "30m-FVG 27298.25-27314.75",
+      "30m-FVG 27325.75-27336.5"
+     ],
+     "getappt_details": [
+      {
+       "level": "1h-FVG 27298.75-27336.5",
+       "tf": "1h",
+       "von": 27298.75,
+       "bis": 27336.5
+      },
+      {
+       "level": "30m-FVG 27298.25-27314.75",
+       "tf": "30m",
+       "von": 27298.25,
+       "bis": 27314.75
+      },
+      {
+       "level": "30m-FVG 27325.75-27336.5",
+       "tf": "30m",
+       "von": 27325.75,
+       "bis": 27336.5
+      }
+     ]
+    },
+    {
+     "kerze": "09:45",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "asia_high",
+      "30m ITH 27467.25"
+     ],
+     "getappt_details": [
+      {
+       "level": "asia_high",
+       "preis": 27540.5
+      },
+      {
+       "level": "30m ITH 27467.25",
+       "preis": 27467.25
+      }
+     ]
+    },
+    {
+     "kerze": "10:00",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:15",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "relative EQL 27243.25"
+     ],
+     "getappt_details": [
+      {
+       "level": "relative EQL 27243.25",
+       "preis": 27243.25
+      }
+     ]
+    },
+    {
+     "kerze": "10:30",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:45",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    }
+   ],
+   "fazit": "Die erste NY-AM-Kerze (09:30) hat selbst manipuliert - kein Stacked PO3 noetig."
+  },
   "sessions_heute": {
    "asia": {
     "high": 27540.5,
@@ -230,9 +328,14 @@
     "high": 27360.75,
     "low": 27233.75,
     "open": 27292.25,
-    "close": 27298.25
+    "close": 27298.0
    },
-   "ny_am": null
+   "ny_am": {
+    "high": 27553.0,
+    "low": 27239.0,
+    "open": 27383.5,
+    "close": 27384.5
+   }
   },
   "tage": {
    "2026-11-16": {
@@ -369,32 +472,32 @@
    "these_status": "unberuehrt",
    "cisd_bullish": 27545.0,
    "cisd_bearish": 26957.0,
-   "cisd_bullish_status": "unberuehrt",
+   "cisd_bullish_status": "sweep",
    "cisd_bearish_status": "sweep",
    "mss": false
   },
   "trend_1h": {
    "richtung": "bullish",
-   "letztes_swing_high": 27613.25,
-   "letztes_swing_low": 27273.5,
-   "traegt_these": 27273.5,
+   "letztes_swing_high": 27553.0,
+   "letztes_swing_low": 27243.25,
+   "traegt_these": 27243.25,
    "these_status": "sweep",
-   "cisd_bullish": 27572.25,
-   "cisd_bearish": 27353.25,
-   "cisd_bullish_status": "sweep",
-   "cisd_bearish_status": "body_close",
+   "cisd_bullish": 27475.5,
+   "cisd_bearish": 27279.25,
+   "cisd_bullish_status": "unberuehrt",
+   "cisd_bearish_status": "sweep",
    "mss": false,
    "hinweis": "Tag 3: nur ein Wick jenseits des tragenden Swings = Liquidity Sweep, kein Bruch. Der Trend gilt weiter, der Sweep ist eher ein Zeichen von Trendstaerke."
   },
   "trend_30m": {
-   "richtung": "bearish",
-   "letztes_swing_high": 27381.0,
-   "letztes_swing_low": 27233.75,
-   "traegt_these": 27381.0,
+   "richtung": "range",
+   "letztes_swing_high": 27553.0,
+   "letztes_swing_low": 27239.0,
+   "traegt_these": 27553.0,
    "these_status": "unberuehrt",
-   "cisd_bullish": 27351.0,
-   "cisd_bearish": 27257.5,
-   "cisd_bullish_status": "sweep",
+   "cisd_bullish": 27435.0,
+   "cisd_bearish": 27273.0,
+   "cisd_bullish_status": "body_close",
    "cisd_bearish_status": "sweep",
    "mss": false
   },
@@ -549,59 +652,144 @@
    }
   ],
   "range_ote": {
-   "leg": "bearish",
-   "von": 27233.75,
-   "bis": 27544.25,
-   "spanne": 310.5,
-   "equilibrium": 27389.0,
-   "ote_von": 27426.26,
-   "ote_bis": 27479.04,
-   "golden_pocket": 27452.65,
-   "preis_bei_prozent": 20.8,
-   "preis_in": "discount",
-   "start_et": "2026-12-01 19:30",
-   "extrem_et": "2026-12-02 02:00",
-   "extrem_unbestaetigt": true,
-   "uebersprungene_ranges": []
-  },
-  "range_ote_1h": {
-   "leg": "bearish",
-   "von": 27233.75,
-   "bis": 27613.25,
-   "spanne": 379.5,
-   "equilibrium": 27423.5,
-   "ote_von": 27469.04,
-   "ote_bis": 27533.56,
-   "golden_pocket": 27501.3,
-   "preis_bei_prozent": 17.0,
-   "preis_in": "discount",
-   "start_et": "2026-12-01 15:00",
-   "extrem_et": "2026-12-02 02:00",
-   "extrem_unbestaetigt": true,
-   "uebersprungene_ranges": []
-  },
-  "range_ote_4h": {
    "leg": "bullish",
-   "von": 24976.5,
+   "von": 26208.5,
    "bis": 27613.25,
-   "spanne": 2636.75,
-   "equilibrium": 26294.88,
-   "ote_von": 25530.22,
-   "ote_bis": 25978.47,
-   "golden_pocket": 25754.34,
-   "preis_bei_prozent": 88.1,
+   "spanne": 1404.75,
+   "equilibrium": 26910.88,
+   "ote_von": 26503.5,
+   "ote_bis": 26742.31,
+   "golden_pocket": 26622.9,
+   "preis_bei_prozent": 92.3,
    "preis_in": "premium",
-   "start_et": "2026-11-20 14:00",
-   "extrem_et": "2026-12-01 14:00",
-   "extrem_unbestaetigt": true,
+   "start_et": "2026-11-27 10:00",
+   "extrem_et": "2026-12-01 15:30",
+   "extrem_unbestaetigt": false,
    "uebersprungene_ranges": [
     {
-     "von": 25027.5,
-     "bis": 27137.0,
-     "equilibrium": 26082.25,
+     "von": 27239.0,
+     "bis": 27553.0,
+     "equilibrium": 27396.0,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27243.25,
+     "bis": 27553.0,
+     "equilibrium": 27398.12,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27233.75,
+     "bis": 27553.0,
+     "equilibrium": 27393.38,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27233.75,
+     "bis": 27544.25,
+     "equilibrium": 27389.0,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27233.75,
+     "bis": 27613.25,
+     "equilibrium": 27423.5,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27140.5,
+     "bis": 27613.25,
+     "equilibrium": 27376.88,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27040.75,
+     "bis": 27613.25,
+     "equilibrium": 27327.0,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27040.0,
+     "bis": 27613.25,
+     "equilibrium": 27326.62,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27022.5,
+     "bis": 27613.25,
+     "equilibrium": 27317.88,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 26870.25,
+     "bis": 27613.25,
+     "equilibrium": 27241.75,
      "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
     }
    ]
+  },
+  "range_ote_1h": {
+   "leg": "bullish",
+   "von": 26208.5,
+   "bis": 27613.25,
+   "spanne": 1404.75,
+   "equilibrium": 26910.88,
+   "ote_von": 26503.5,
+   "ote_bis": 26742.31,
+   "golden_pocket": 26622.9,
+   "preis_bei_prozent": 92.3,
+   "preis_in": "premium",
+   "start_et": "2026-11-27 10:00",
+   "extrem_et": "2026-12-01 15:00",
+   "extrem_unbestaetigt": false,
+   "uebersprungene_ranges": [
+    {
+     "von": 27233.75,
+     "bis": 27613.25,
+     "equilibrium": 27423.5,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27140.5,
+     "bis": 27613.25,
+     "equilibrium": 27376.88,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27040.75,
+     "bis": 27613.25,
+     "equilibrium": 27327.0,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 27022.5,
+     "bis": 27613.25,
+     "equilibrium": 27317.88,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 26870.25,
+     "bis": 27613.25,
+     "equilibrium": 27241.75,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    }
+   ]
+  },
+  "range_ote_4h": {
+   "leg": "bullish",
+   "von": 25027.5,
+   "bis": 27613.25,
+   "spanne": 2585.75,
+   "equilibrium": 26320.38,
+   "ote_von": 25570.51,
+   "ote_bis": 26010.08,
+   "golden_pocket": 25790.3,
+   "preis_bei_prozent": 95.8,
+   "preis_in": "premium",
+   "start_et": "2026-11-25 06:00",
+   "extrem_et": "2026-12-01 14:00",
+   "extrem_unbestaetigt": false,
+   "uebersprungene_ranges": []
   },
   "range_ote_1w": {
    "leg": "bullish",
@@ -612,7 +800,7 @@
    "ote_von": 19642.86,
    "ote_bis": 22219.47,
    "golden_pocket": 20931.17,
-   "preis_bei_prozent": 71.5,
+   "preis_bei_prozent": 72.9,
    "preis_in": "premium",
    "start_et": "2025-04-06 18:00",
    "extrem_et": "2026-10-04 18:00",
@@ -653,7 +841,7 @@
    "ote_von": 29093.3,
    "ote_bis": 30222.1,
    "golden_pocket": 29657.7,
-   "preis_bei_prozent": 35.0,
+   "preis_bei_prozent": 38.1,
    "preis_in": "discount",
    "start_et": "2026-10-05 18:00",
    "extrem_et": "2026-11-19 18:00",
@@ -1334,16 +1522,6 @@
     "ifvg_et": "2026-12-01 18:00",
     "ifvg_abstand_pkt": 76.25,
     "ifvg_knapp": false
-   },
-   {
-    "richtung": "bearish",
-    "von": 27381.0,
-    "bis": 27491.25,
-    "mitte": 27436.12,
-    "et": "2026-12-01 22:00",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false
    }
   ],
   "fvg_1h": [
@@ -1610,26 +1788,39 @@
    },
    {
     "richtung": "bearish",
-    "von": 27477.25,
-    "bis": 27485.25,
-    "mitte": 27481.25,
-    "et": "2026-12-01 21:00",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false
-   },
-   {
-    "richtung": "bearish",
     "von": 27365.75,
     "bis": 27440.5,
     "mitte": 27403.12,
     "et": "2026-12-01 22:00",
     "unmediated": false,
     "erster_tap_et": "2026-12-01 23:00",
-    "ifvg": false
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 08:00",
+    "ifvg_abstand_pkt": 35.25,
+    "ifvg_knapp": false
    }
   ],
   "fvg_30m": [
+   {
+    "richtung": "bearish",
+    "von": 31573.5,
+    "bis": 31580.0,
+    "mitte": 31576.75,
+    "et": "2026-10-06 12:00",
+    "unmediated": true,
+    "erster_tap_et": null,
+    "ifvg": false
+   },
+   {
+    "richtung": "bearish",
+    "von": 31421.5,
+    "bis": 31429.75,
+    "mitte": 31425.62,
+    "et": "2026-10-07 23:00",
+    "unmediated": true,
+    "erster_tap_et": null,
+    "ifvg": false
+   },
    {
     "richtung": "bearish",
     "von": 31116.0,
@@ -1731,71 +1922,6 @@
     "ifvg": false
    },
    {
-    "richtung": "bullish",
-    "von": 27129.0,
-    "bis": 27169.0,
-    "mitte": 27149.0,
-    "et": "2026-11-30 21:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 22:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 00:30",
-    "ifvg_abstand_pkt": 3.25,
-    "ifvg_knapp": true
-   },
-   {
-    "richtung": "bullish",
-    "von": 27196.5,
-    "bis": 27212.0,
-    "mitte": 27204.25,
-    "et": "2026-11-30 22:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 22:30",
-    "ifvg": true,
-    "ifvg_et": "2026-11-30 23:00",
-    "ifvg_abstand_pkt": 21.25,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bearish",
-    "von": 27211.5,
-    "bis": 27212.0,
-    "mitte": 27211.75,
-    "et": "2026-11-30 23:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 05:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 05:30",
-    "ifvg_abstand_pkt": 85.5,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 27252.75,
-    "bis": 27290.25,
-    "mitte": 27271.5,
-    "et": "2026-12-01 06:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 08:00",
-    "ifvg_abstand_pkt": 8.25,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 27303.25,
-    "bis": 27352.0,
-    "mitte": 27327.62,
-    "et": "2026-12-01 06:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 07:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 08:00",
-    "ifvg_abstand_pkt": 58.75,
-    "ifvg_knapp": false
-   },
-   {
     "richtung": "bearish",
     "von": 27264.25,
     "bis": 27309.25,
@@ -1836,23 +1962,16 @@
    },
    {
     "richtung": "bearish",
-    "von": 27493.5,
-    "bis": 27495.0,
-    "mitte": 27494.25,
-    "et": "2026-12-01 20:30",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false
-   },
-   {
-    "richtung": "bearish",
     "von": 27419.25,
     "bis": 27440.5,
     "mitte": 27429.88,
     "et": "2026-12-01 21:30",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 07:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 08:00",
+    "ifvg_abstand_pkt": 21.75,
+    "ifvg_knapp": false
    },
    {
     "richtung": "bearish",
@@ -1862,7 +1981,10 @@
     "et": "2026-12-01 22:00",
     "unmediated": false,
     "erster_tap_et": "2026-12-01 23:00",
-    "ifvg": false
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 07:00",
+    "ifvg_abstand_pkt": 3.0,
+    "ifvg_knapp": true
    },
    {
     "richtung": "bearish",
@@ -1875,6 +1997,58 @@
     "ifvg": true,
     "ifvg_et": "2026-12-02 03:00",
     "ifvg_abstand_pkt": 55.0,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 27298.25,
+    "bis": 27314.75,
+    "mitte": 27306.5,
+    "et": "2026-12-02 06:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:00",
+    "ifvg_abstand_pkt": 25.25,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 27325.75,
+    "bis": 27336.5,
+    "mitte": 27331.12,
+    "et": "2026-12-02 07:00",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:00",
+    "ifvg_abstand_pkt": 52.75,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 27384.75,
+    "bis": 27390.0,
+    "mitte": 27387.38,
+    "et": "2026-12-02 07:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 08:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 2.75,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 27438.75,
+    "bis": 27452.25,
+    "mitte": 27445.5,
+    "et": "2026-12-02 08:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 56.75,
     "ifvg_knapp": false
    }
   ],
@@ -1958,115 +2132,6 @@
     "leg_start_et": "2026-11-30 11:30"
    },
    {
-    "richtung": "bearish",
-    "von": 27264.0,
-    "bis": 27309.25,
-    "mitte": 27286.62,
-    "et": "2026-12-01 08:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 09:45",
-    "ifvg_abstand_pkt": 105.5,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 06:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 27265.5,
-    "bis": 27363.5,
-    "mitte": 27314.5,
-    "et": "2026-12-01 10:45",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 21:45",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 02:00",
-    "ifvg_abstand_pkt": 11.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 20:30"
-   },
-   {
-    "richtung": "bullish",
-    "von": 27396.0,
-    "bis": 27410.5,
-    "mitte": 27403.25,
-    "et": "2026-12-01 11:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 11:15",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 21:45",
-    "ifvg_abstand_pkt": 33.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 20:30"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27512.0,
-    "bis": 27539.5,
-    "mitte": 27525.75,
-    "et": "2026-12-01 18:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 18:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 19:45",
-    "ifvg_abstand_pkt": 1.25,
-    "ifvg_knapp": true,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 15:45"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27512.0,
-    "bis": 27526.0,
-    "mitte": 27519.0,
-    "et": "2026-12-01 18:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 18:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 19:45",
-    "ifvg_abstand_pkt": 14.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 15:45"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27365.75,
-    "bis": 27384.5,
-    "mitte": 27375.12,
-    "et": "2026-12-01 22:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 23:00",
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 15:45"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27338.75,
-    "bis": 27346.0,
-    "mitte": 27342.38,
-    "et": "2026-12-01 22:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 22:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 22:45",
-    "ifvg_abstand_pkt": 7.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 15:45"
-   },
-   {
     "richtung": "bullish",
     "von": 27339.0,
     "bis": 27349.5,
@@ -2104,9 +2169,12 @@
     "bis": 27277.75,
     "mitte": 27274.75,
     "et": "2026-12-02 03:00",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 03:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 05:00",
+    "ifvg_abstand_pkt": 0.5,
+    "ifvg_knapp": true,
     "gesponsort": false,
     "sponsor": null,
     "leg_start_et": "2026-12-02 02:00"
@@ -2119,65 +2187,112 @@
     "et": "2026-12-02 03:15",
     "unmediated": false,
     "erster_tap_et": "2026-12-02 03:30",
-    "ifvg": false,
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 04:30",
+    "ifvg_abstand_pkt": 6.5,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27308.25,
+    "bis": 27314.75,
+    "mitte": 27311.5,
+    "et": "2026-12-02 06:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:15",
+    "ifvg_abstand_pkt": 35.25,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27325.75,
+    "bis": 27332.75,
+    "mitte": 27329.25,
+    "et": "2026-12-02 06:45",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:15",
+    "ifvg_abstand_pkt": 52.75,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27377.25,
+    "bis": 27390.0,
+    "mitte": 27383.62,
+    "et": "2026-12-02 07:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 08:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:30",
+    "ifvg_abstand_pkt": 13.25,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27418.0,
+    "bis": 27452.25,
+    "mitte": 27435.12,
+    "et": "2026-12-02 08:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:15",
+    "ifvg_abstand_pkt": 36.0,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27360.75,
+    "bis": 27385.5,
+    "mitte": 27373.12,
+    "et": "2026-12-02 10:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 10:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:00",
+    "ifvg_abstand_pkt": 41.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep asia_high (27540.5)",
+    "leg_start_et": "2026-12-02 09:45"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27360.75,
+    "bis": 27361.5,
+    "mitte": 27361.12,
+    "et": "2026-12-02 11:00",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 11:15",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:15",
+    "ifvg_abstand_pkt": 8.75,
+    "ifvg_knapp": false,
     "gesponsort": false,
     "sponsor": null,
     "leg_start_et": "2026-12-02 02:00"
    }
   ],
   "fvg_5m": [
-   {
-    "richtung": "bullish",
-    "von": 25217.5,
-    "bis": 25251.0,
-    "mitte": 25234.25,
-    "et": "2026-11-25 12:00",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 25299.25,
-    "bis": 25367.5,
-    "mitte": 25333.38,
-    "et": "2026-11-25 12:05",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 25382.25,
-    "bis": 25465.0,
-    "mitte": 25423.62,
-    "et": "2026-11-25 12:10",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 25589.25,
-    "bis": 25606.0,
-    "mitte": 25597.62,
-    "et": "2026-11-25 12:40",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
    {
     "richtung": "bullish",
     "von": 26139.25,
@@ -2257,174 +2372,190 @@
     "leg_start_et": "2026-12-01 01:40"
    },
    {
+    "richtung": "bullish",
+    "von": 27467.25,
+    "bis": 27481.5,
+    "mitte": 27474.38,
+    "et": "2026-12-02 08:35",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 08:40",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 08:45",
+    "ifvg_abstand_pkt": 6.25,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 05:20"
+   },
+   {
     "richtung": "bearish",
-    "von": 27388.75,
-    "bis": 27408.5,
-    "mitte": 27398.62,
-    "et": "2026-12-01 21:50",
+    "von": 27467.5,
+    "bis": 27470.25,
+    "mitte": 27468.88,
+    "et": "2026-12-02 09:05",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 27.0,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 08:40"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27443.25,
+    "bis": 27458.75,
+    "mitte": 27451.0,
+    "et": "2026-12-02 09:10",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 38.5,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 08:40"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27415.25,
+    "bis": 27415.75,
+    "mitte": 27415.5,
+    "et": "2026-12-02 09:25",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 81.5,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 08:40"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27371.5,
+    "bis": 27378.75,
+    "mitte": 27375.12,
+    "et": "2026-12-02 09:40",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 118.5,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 08:40"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27371.5,
+    "bis": 27490.75,
+    "mitte": 27431.12,
+    "et": "2026-12-02 09:50",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:55",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:15",
+    "ifvg_abstand_pkt": 29.5,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 05:20"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27370.0,
+    "bis": 27385.5,
+    "mitte": 27377.75,
+    "et": "2026-12-02 10:20",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 10:55",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:05",
+    "ifvg_abstand_pkt": 16.25,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep asia_high (27540.5)",
+    "leg_start_et": "2026-12-02 09:55"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27298.5,
+    "bis": 27308.0,
+    "mitte": 27303.25,
+    "et": "2026-12-02 10:25",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 10:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:30",
+    "ifvg_abstand_pkt": 11.75,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep asia_high (27540.5)",
+    "leg_start_et": "2026-12-02 09:55"
+   },
+   {
+    "richtung": "bearish",
+    "von": 27365.5,
+    "bis": 27390.25,
+    "mitte": 27377.88,
+    "et": "2026-12-02 11:25",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 11:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:45",
+    "ifvg_abstand_pkt": 23.5,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep asia_high (27540.5)",
+    "leg_start_et": "2026-12-02 09:55"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27389.5,
+    "bis": 27411.25,
+    "mitte": 27400.38,
+    "et": "2026-12-02 11:50",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 11:55",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 12:00",
+    "ifvg_abstand_pkt": 7.75,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQL 27243.25 (27243.25)",
+    "leg_start_et": "2026-12-02 10:25"
+   },
+   {
+    "richtung": "bullish",
+    "von": 27418.25,
+    "bis": 27427.25,
+    "mitte": 27422.75,
+    "et": "2026-12-02 12:25",
     "unmediated": true,
     "erster_tap_et": null,
     "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 15:50"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27320.0,
-    "bis": 27322.75,
-    "mitte": 27321.38,
-    "et": "2026-12-01 22:20",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 22:25",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 22:25",
-    "ifvg_abstand_pkt": 15.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 16:35"
-   },
-   {
-    "richtung": "bullish",
-    "von": 27331.5,
-    "bis": 27347.25,
-    "mitte": 27339.38,
-    "et": "2026-12-01 22:55",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 23:15",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 23:55",
-    "ifvg_abstand_pkt": 10.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bullish",
-    "von": 27356.75,
-    "bis": 27358.75,
-    "mitte": 27357.75,
-    "et": "2026-12-01 23:05",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 23:10",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 23:15",
-    "ifvg_abstand_pkt": 5.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bullish",
-    "von": 27326.0,
-    "bis": 27340.25,
-    "mitte": 27333.12,
-    "et": "2026-12-02 00:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 00:35",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 00:35",
-    "ifvg_abstand_pkt": 4.5,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27329.5,
-    "bis": 27340.25,
-    "mitte": 27334.88,
-    "et": "2026-12-02 00:40",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 03:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:05",
-    "ifvg_abstand_pkt": 7.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 19:55"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27306.5,
-    "bis": 27315.75,
-    "mitte": 27311.12,
-    "et": "2026-12-02 00:50",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 00:55",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 01:40",
-    "ifvg_abstand_pkt": 1.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 19:55"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27275.75,
-    "bis": 27283.5,
-    "mitte": 27279.62,
-    "et": "2026-12-02 02:10",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 02:45",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:00",
-    "ifvg_abstand_pkt": 50.25,
-    "ifvg_knapp": false,
     "gesponsort": true,
-    "sponsor": "Sweep 30m ITL 27448.25 (27448.25)",
-    "leg_start_et": "2026-12-01 21:05"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27270.0,
-    "bis": 27270.25,
-    "mitte": 27270.12,
-    "et": "2026-12-02 02:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 02:40",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 02:45",
-    "ifvg_abstand_pkt": 2.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 21:10"
+    "sponsor": "Sweep relative EQL 27243.25 (27243.25)",
+    "leg_start_et": "2026-12-02 10:25"
    },
    {
     "richtung": "bullish",
-    "von": 27284.25,
-    "bis": 27329.75,
-    "mitte": 27307.0,
-    "et": "2026-12-02 03:05",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 03:15",
+    "von": 27430.5,
+    "bis": 27442.75,
+    "mitte": 27436.62,
+    "et": "2026-12-02 12:30",
+    "unmediated": true,
+    "erster_tap_et": null,
     "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-02 02:10"
-   },
-   {
-    "richtung": "bearish",
-    "von": 27325.75,
-    "bis": 27329.75,
-    "mitte": 27327.75,
-    "et": "2026-12-02 03:20",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 03:25",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:25",
-    "ifvg_abstand_pkt": 12.75,
-    "ifvg_knapp": false,
     "gesponsort": true,
-    "sponsor": "1h-FVG 27365.75-27440.5",
-    "leg_start_et": "2026-12-01 23:00"
+    "sponsor": "Sweep relative EQL 27243.25 (27243.25)",
+    "leg_start_et": "2026-12-02 10:25"
    }
   ],
   "ith_itl": [
@@ -2943,20 +3074,6 @@
     "bruch_zeit_et": "2026-11-30 01:00"
    },
    {
-    "art": "1h ITL",
-    "preis": 25404.75,
-    "aus_fvg": [
-     25566.25,
-     25573.5
-    ],
-    "fvg_breite": 7.25,
-    "tap_et": "2026-11-25 08:00",
-    "extrem_in_tap_kerze": true,
-    "et": "2026-11-25 08:00",
-    "status": "body_close",
-    "bruch_zeit_et": "2026-11-25 10:00"
-   },
-   {
     "art": "1h ITH",
     "preis": 26146.25,
     "aus_fvg": [
@@ -3000,6 +3117,19 @@
    },
    {
     "art": "1h ITL",
+    "preis": 27233.75,
+    "aus_fvg": [
+     27477.25,
+     27485.25
+    ],
+    "fvg_breite": 8.0,
+    "tap_et": "2026-12-02 08:00",
+    "extrem_in_tap_kerze": false,
+    "et": "2026-12-02 02:00",
+    "status": "unberuehrt"
+   },
+   {
+    "art": "1h ITL",
     "preis": 27273.5,
     "aus_fvg": [
      27365.75,
@@ -3037,20 +3167,6 @@
     "et": "2026-11-23 09:30",
     "status": "body_close",
     "bruch_zeit_et": "2026-11-30 01:30"
-   },
-   {
-    "art": "30m ITL",
-    "preis": 25573.5,
-    "aus_fvg": [
-     25708.0,
-     25792.0
-    ],
-    "fvg_breite": 84.0,
-    "tap_et": "2026-11-25 05:00",
-    "extrem_in_tap_kerze": true,
-    "et": "2026-11-25 05:00",
-    "status": "body_close",
-    "bruch_zeit_et": "2026-11-25 06:00"
    },
    {
     "art": "30m ITL",
@@ -3137,6 +3253,19 @@
    },
    {
     "art": "30m ITL",
+    "preis": 27233.75,
+    "aus_fvg": [
+     27493.5,
+     27495.0
+    ],
+    "fvg_breite": 1.5,
+    "tap_et": "2026-12-02 08:30",
+    "extrem_in_tap_kerze": false,
+    "et": "2026-12-02 02:00",
+    "status": "unberuehrt"
+   },
+   {
+    "art": "30m ITL",
     "preis": 27273.5,
     "aus_fvg": [
      27365.75,
@@ -3148,27 +3277,23 @@
     "et": "2026-12-01 22:30",
     "status": "body_close",
     "bruch_zeit_et": "2026-12-02 02:00"
+   },
+   {
+    "art": "30m ITH",
+    "preis": 27467.25,
+    "aus_fvg": [
+     27384.75,
+     27390.0
+    ],
+    "fvg_breite": 5.25,
+    "tap_et": "2026-12-02 08:00",
+    "extrem_in_tap_kerze": true,
+    "et": "2026-12-02 08:00",
+    "status": "body_close",
+    "bruch_zeit_et": "2026-12-02 08:30"
    }
   ],
   "rejection_blocks_30m": [
-   {
-    "richtung": "bullish",
-    "level": "4h-FVG 25653.25-25706.0 (Oberkante)",
-    "level_preis": 25706.0,
-    "von": 25637.25,
-    "bis": 25727.75,
-    "mitte": 25682.5,
-    "et": "2026-11-25 02:30"
-   },
-   {
-    "richtung": "bullish",
-    "level": "Data Low Core PCE Price Index m/m 11-25 08:30",
-    "level_preis": 25404.75,
-    "von": 25027.5,
-    "bis": 25409.0,
-    "mitte": 25218.25,
-    "et": "2026-11-25 09:30"
-   },
    {
     "richtung": "bearish",
     "level": "pdh",
@@ -3204,6 +3329,24 @@
     "bis": 27381.0,
     "mitte": 27366.0,
     "et": "2026-12-01 23:00"
+   },
+   {
+    "richtung": "bullish",
+    "level": "30m-FVG 27384.75-27390.0 (Oberkante)",
+    "level_preis": 27390.0,
+    "von": 27364.75,
+    "bis": 27416.5,
+    "mitte": 27390.62,
+    "et": "2026-12-02 08:00"
+   },
+   {
+    "richtung": "bearish",
+    "level": "1h-FVG 27477.25-27485.25 (Oberkante)",
+    "level_preis": 27485.25,
+    "von": 27475.75,
+    "bis": 27509.75,
+    "mitte": 27492.75,
+    "et": "2026-12-02 08:30"
    }
   ],
   "devil_marks_30m": [
@@ -3226,6 +3369,11 @@
     "seite": "oben",
     "preis": 27540.5,
     "et": "2026-12-01 20:00"
+   },
+   {
+    "seite": "oben",
+    "preis": 27298.25,
+    "et": "2026-12-02 05:30"
    }
   ],
   "equal_levels_1h": [
@@ -3270,16 +3418,24 @@
    {
     "von": 27481.0,
     "bis": 27545.0,
-    "gefuellt": false,
+    "gefuellt": true,
     "datum": "2026-12-02"
    }
   ],
-  "vwap": 27386.2,
+  "vwap": 27383.89,
   "market_condition": {
    "fvgs_letzte_60_bars": 12,
    "bewertung": "gut"
   },
   "data_levels": [
+   {
+    "termin": "FOMC Meeting Minutes",
+    "zeit_et": "2026-11-18 14:00",
+    "data_high": 27265.25,
+    "data_low": 27119.5,
+    "data_high_status": "body_close",
+    "data_low_status": "body_close"
+   },
    {
     "termin": "Core PCE Price Index m/m",
     "zeit_et": "2026-11-25 08:30",
@@ -3310,21 +3466,82 @@
      "hat_manipuliert": false
     },
     "london": {
-     "beendet": false,
+     "beendet": true,
      "start_et": "2026-12-02 02:00",
-     "ende_et": "2026-12-02 03:35",
+     "ende_et": "2026-12-02 05:55",
      "sweeps": [],
      "fvg_taps": [],
      "richtung": null,
      "hat_manipuliert": false
     },
-    "ny_am": null
+    "ny_am": {
+     "beendet": true,
+     "start_et": "2026-12-02 09:30",
+     "ende_et": "2026-12-02 10:55",
+     "sweeps": [
+      {
+       "level": "asia_high",
+       "preis": 27540.5,
+       "seite": "high",
+       "et": "2026-12-02 09:50",
+       "level_seit_et": "2026-12-02 00:00"
+      },
+      {
+       "level": "relative EQL 27243.25",
+       "preis": 27243.25,
+       "seite": "low",
+       "et": "2026-12-02 10:25",
+       "level_seit_et": "2026-12-02 08:00"
+      }
+     ],
+     "fvg_taps": [
+      {
+       "zone": "1h-FVG 27298.75-27336.5",
+       "tf": "1h",
+       "von": 27298.75,
+       "bis": 27336.5,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      },
+      {
+       "zone": "30m-FVG 27298.25-27314.75",
+       "tf": "30m",
+       "von": 27298.25,
+       "bis": 27314.75,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      },
+      {
+       "zone": "30m-FVG 27325.75-27336.5",
+       "tf": "30m",
+       "von": 27325.75,
+       "bis": 27336.5,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      }
+     ],
+     "richtung": "beide",
+     "hat_manipuliert": true
+    }
    },
-   "hat_manipuliert": false
+   "hat_manipuliert": true
   },
   "daily_profile": {
-   "profil": "noch nicht bestimmbar - London laeuft noch, bisher keine Manipulation in ein HTF Key Level",
-   "london_hat_asia_gesweept": true
+   "profil": "1: London/Asia Accumulation -> NY Manipulation & Distribution (London seitwaerts ohne Manipulation, vorlaeufig bis NY AM)",
+   "london_hat_asia_gesweept": true,
+   "london_hat_htf_key_level_getappt": [],
+   "london_bildet_tageshoch": false,
+   "london_bildet_tagestief": true,
+   "london_stark": false,
+   "asia_spanne": 267.0,
+   "london_spanne": 127.0,
+   "london_median_spanne": 237.5,
+   "ny_am_bisher": {
+    "high": 27553.0,
+    "low": 27239.0,
+    "open": 27383.5,
+    "close": 27384.5
+   }
   },
   "fetch_warnung": {
    "fehlende_kerzen": {
@@ -3363,9 +3580,9 @@
   }
  },
  "es": {
-  "preis": 7393.75,
-  "letzte_bar_et": "2026-12-02 03:30",
-  "datenende_utc": "2026-12-02 08:39",
+  "preis": 7429.75,
+  "letzte_bar_et": "2026-12-02 12:30",
+  "datenende_utc": "2026-12-02 17:39",
   "handelstag": "2026-12-02",
   "handelstag_hat_kerzen": true,
   "markt_geschlossen": null,
@@ -3378,17 +3595,21 @@
    "pml": 6898.0,
    "asia_high": 7415.5,
    "asia_low": 7384.25,
-   "london_high": 7402.0,
+   "london_high": 7403.0,
    "london_low": 7380.5,
-   "ny_am_high": null,
-   "ny_am_low": null
+   "ny_am_high": 7438.25,
+   "ny_am_low": 7393.0
   },
   "level_status": {
    "pdh": {
     "level": 7428.25,
-    "status": "unberuehrt",
-    "status_5m": "unberuehrt",
-    "status_seit_entstehung": "unberuehrt"
+    "status": "body_close",
+    "zeit_et": "2026-12-02 08:30",
+    "erster_sweep_et": "2026-12-02 08:00",
+    "status_5m": "body_close",
+    "erster_sweep_et_5m": "2026-12-02 08:25",
+    "zeit_et_5m": "2026-12-02 08:30",
+    "status_seit_entstehung": "body_close"
    },
    "pdl": {
     "level": 7342.25,
@@ -3425,9 +3646,11 @@
    },
    "asia_high": {
     "level": 7415.5,
-    "status": "unberuehrt",
-    "status_5m": "unberuehrt",
-    "status_seit_entstehung": "unberuehrt"
+    "status": "body_close",
+    "zeit_et": "2026-12-02 07:00",
+    "status_5m": "body_close",
+    "zeit_et_5m": "2026-12-02 07:15",
+    "status_seit_entstehung": "body_close"
    },
    "asia_low": {
     "level": 7384.25,
@@ -3440,13 +3663,28 @@
     "status_seit_entstehung": "body_close"
    },
    "london_high": {
-    "level": 7402.0,
+    "level": 7403.0,
+    "status": "body_close",
+    "zeit_et": "2026-12-02 06:00",
+    "status_5m": "body_close",
+    "erster_sweep_et_5m": "2026-12-02 06:05",
+    "zeit_et_5m": "2026-12-02 06:20",
+    "status_seit_entstehung": "body_close"
+   },
+   "london_low": {
+    "level": 7380.5,
     "status": "unberuehrt",
     "status_5m": "unberuehrt",
     "status_seit_entstehung": "unberuehrt"
    },
-   "london_low": {
-    "level": 7380.5,
+   "ny_am_high": {
+    "level": 7438.25,
+    "status": "unberuehrt",
+    "status_5m": "unberuehrt",
+    "status_seit_entstehung": "unberuehrt"
+   },
+   "ny_am_low": {
+    "level": 7393.0,
     "status": "unberuehrt",
     "status_5m": "unberuehrt",
     "status_seit_entstehung": "unberuehrt"
@@ -3456,15 +3694,67 @@
   "pm_monat": "2026-11",
   "pw_woche_ab": "2026-11-23",
   "heute_bisher": {
-   "high": 7415.5,
+   "high": 7438.25,
    "low": 7380.5,
    "open": 7410.25,
-   "close": 7393.75
+   "close": 7429.75
   },
-  "heute_high_zeit_et": "2026-12-01 20:05",
+  "heute_high_zeit_et": "2026-12-02 08:30",
   "heute_low_zeit_et": "2026-12-02 02:10",
-  "po3_form": "OHLC (bearische Manipulation zuerst nach oben)",
-  "stacked_po3": null,
+  "po3_form": "OLHC (bullische Manipulation zuerst nach unten)",
+  "stacked_po3": {
+   "kerzen": [
+    {
+     "kerze": "09:30",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "09:45",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "relative EQH 7436.5",
+      "30m ITH 7429.5"
+     ],
+     "getappt_details": [
+      {
+       "level": "relative EQH 7436.5",
+       "preis": 7436.5
+      },
+      {
+       "level": "30m ITH 7429.5",
+       "preis": 7429.5
+      }
+     ]
+    },
+    {
+     "kerze": "10:00",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:15",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:30",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:45",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    }
+   ],
+   "fazit": "Die erste Kerze hat nicht manipuliert, 09:45 hat es nachgeholt - Stacked PO3 nach Tag 23."
+  },
   "sessions_heute": {
    "asia": {
     "high": 7415.5,
@@ -3473,12 +3763,17 @@
     "close": 7391.25
    },
    "london": {
-    "high": 7402.0,
+    "high": 7403.0,
     "low": 7380.5,
     "open": 7385.5,
-    "close": 7393.75
+    "close": 7401.25
    },
-   "ny_am": null
+   "ny_am": {
+    "high": 7438.25,
+    "low": 7393.0,
+    "open": 7404.5,
+    "close": 7413.0
+   }
   },
   "tage": {
    "2026-11-16": {
@@ -3615,35 +3910,33 @@
    "these_status": "unberuehrt",
    "cisd_bullish": 7416.5,
    "cisd_bearish": 7335.5,
-   "cisd_bullish_status": "unberuehrt",
+   "cisd_bullish_status": "body_close",
    "cisd_bearish_status": "unberuehrt",
    "mss": false
   },
   "trend_1h": {
-   "richtung": "bearish",
-   "letztes_swing_high": 7415.5,
-   "letztes_swing_low": 7384.25,
-   "traegt_these": 7415.5,
+   "richtung": "range",
+   "letztes_swing_high": 7438.25,
+   "letztes_swing_low": 7393.0,
+   "traegt_these": 7438.25,
    "these_status": "unberuehrt",
-   "cisd_bullish": 7414.5,
-   "cisd_bearish": 7391.75,
+   "cisd_bullish": 7432.25,
+   "cisd_bearish": 7424.5,
    "cisd_bullish_status": "unberuehrt",
    "cisd_bearish_status": "body_close",
    "mss": false
   },
   "trend_30m": {
-   "richtung": "bearish",
-   "letztes_swing_high": 7397.0,
-   "letztes_swing_low": 7380.5,
-   "traegt_these": 7397.0,
-   "these_status": "body_close",
-   "cisd_bullish": 7395.25,
-   "cisd_bearish": 7383.25,
-   "cisd_bullish_status": "body_close",
-   "cisd_bearish_status": "sweep",
-   "these_bruch_zeit_et": "2026-12-02 03:00",
-   "mss": true,
-   "hinweis": "Tag 3: Body Close jenseits des tragenden Swings = Market Structure Shift. 'bearish' beschreibt den Stand VOR dem Shift - ab jetzt HH/HL erwarten. Nicht mehr als intakten Trend schreiben."
+   "richtung": "range",
+   "letztes_swing_high": 7438.25,
+   "letztes_swing_low": 7393.0,
+   "traegt_these": 7438.25,
+   "these_status": "unberuehrt",
+   "cisd_bullish": 7424.5,
+   "cisd_bearish": 7404.5,
+   "cisd_bullish_status": "sweep",
+   "cisd_bearish_status": "body_close",
+   "mss": false
   },
   "struktur_1w": [
    {
@@ -3737,13 +4030,6 @@
   ],
   "struktur_1h": [
    {
-    "art": "BOS",
-    "trend_davor": "bullish",
-    "level": 7250.25,
-    "zeit_et": "2026-11-27 11:00",
-    "bedeutung": "Continuation - Body Close in Trendrichtung (Tag 4)"
-   },
-   {
     "art": "MSS",
     "trend_davor": "bearish",
     "level": 7362.0,
@@ -3763,16 +4049,16 @@
     "level": 7408.0,
     "zeit_et": "2026-12-01 10:00",
     "bedeutung": "Continuation - Body Close in Trendrichtung (Tag 4)"
+   },
+   {
+    "art": "MSS",
+    "trend_davor": "bearish",
+    "level": 7415.5,
+    "zeit_et": "2026-12-02 07:00",
+    "bedeutung": "Trendwende - Body Close gegen den Trend (Tag 4)"
    }
   ],
   "struktur_30m": [
-   {
-    "art": "MSS",
-    "trend_davor": "bullish",
-    "level": 7407.75,
-    "zeit_et": "2026-12-01 18:30",
-    "bedeutung": "Trendwende - Body Close gegen den Trend (Tag 4)"
-   },
    {
     "art": "BOS",
     "trend_davor": "bearish",
@@ -3793,88 +4079,106 @@
     "level": 7397.0,
     "zeit_et": "2026-12-02 03:00",
     "bedeutung": "Trendwende - Body Close gegen den Trend (Tag 4)"
+   },
+   {
+    "art": "BOS",
+    "trend_davor": "bullish",
+    "level": 7403.0,
+    "zeit_et": "2026-12-02 06:00",
+    "bedeutung": "Continuation - Body Close in Trendrichtung (Tag 4)"
    }
   ],
   "range_ote": {
-   "leg": "bearish",
-   "von": 7380.5,
-   "bis": 7428.25,
-   "spanne": 47.75,
-   "equilibrium": 7404.38,
-   "ote_von": 7410.1,
-   "ote_bis": 7418.22,
-   "golden_pocket": 7414.16,
-   "preis_bei_prozent": 27.7,
-   "preis_in": "discount",
-   "start_et": "2026-12-01 15:30",
-   "extrem_et": "2026-12-02 02:00",
-   "extrem_unbestaetigt": true,
+   "leg": "bullish",
+   "von": 7336.0,
+   "bis": 7438.25,
+   "spanne": 102.25,
+   "equilibrium": 7387.12,
+   "ote_von": 7357.47,
+   "ote_bis": 7374.85,
+   "golden_pocket": 7366.16,
+   "preis_bei_prozent": 91.7,
+   "preis_in": "premium",
+   "start_et": "2026-11-30 16:00",
+   "extrem_et": "2026-12-02 09:30",
+   "extrem_unbestaetigt": false,
    "uebersprungene_ranges": [
     {
+     "von": 7393.0,
+     "bis": 7438.25,
+     "equilibrium": 7415.62,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
      "von": 7380.5,
-     "bis": 7415.5,
-     "equilibrium": 7398.0,
+     "bis": 7438.25,
+     "equilibrium": 7409.38,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 7359.25,
+     "bis": 7438.25,
+     "equilibrium": 7398.75,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
+     "von": 7351.5,
+     "bis": 7438.25,
+     "equilibrium": 7394.88,
      "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
     }
    ]
   },
   "range_ote_1h": {
    "leg": "bullish",
-   "von": 7314.5,
-   "bis": 7428.25,
-   "spanne": 113.75,
-   "equilibrium": 7371.38,
-   "ote_von": 7338.39,
-   "ote_bis": 7357.73,
-   "golden_pocket": 7348.06,
-   "preis_bei_prozent": 69.7,
+   "von": 7336.0,
+   "bis": 7438.25,
+   "spanne": 102.25,
+   "equilibrium": 7387.12,
+   "ote_von": 7357.47,
+   "ote_bis": 7374.85,
+   "golden_pocket": 7366.16,
+   "preis_bei_prozent": 91.7,
    "preis_in": "premium",
-   "start_et": "2026-11-30 10:00",
-   "extrem_et": "2026-12-01 15:00",
+   "start_et": "2026-11-30 16:00",
+   "extrem_et": "2026-12-02 08:00",
    "extrem_unbestaetigt": false,
    "uebersprungene_ranges": [
     {
+     "von": 7380.5,
+     "bis": 7438.25,
+     "equilibrium": 7409.38,
+     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
+    },
+    {
      "von": 7359.25,
-     "bis": 7428.25,
-     "equilibrium": 7393.75,
+     "bis": 7438.25,
+     "equilibrium": 7398.75,
      "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
     },
     {
      "von": 7351.5,
-     "bis": 7428.25,
-     "equilibrium": 7389.88,
-     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
-    },
-    {
-     "von": 7336.0,
-     "bis": 7428.25,
-     "equilibrium": 7382.12,
+     "bis": 7438.25,
+     "equilibrium": 7394.88,
      "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
     }
    ]
   },
   "range_ote_4h": {
    "leg": "bullish",
-   "von": 6898.0,
-   "bis": 7428.25,
-   "spanne": 530.25,
-   "equilibrium": 7163.12,
-   "ote_von": 7009.35,
-   "ote_bis": 7099.49,
-   "golden_pocket": 7054.42,
-   "preis_bei_prozent": 93.5,
+   "von": 7314.5,
+   "bis": 7438.25,
+   "spanne": 123.75,
+   "equilibrium": 7376.38,
+   "ote_von": 7340.49,
+   "ote_bis": 7361.52,
+   "golden_pocket": 7351.01,
+   "preis_bei_prozent": 93.1,
    "preis_in": "premium",
-   "start_et": "2026-11-20 14:00",
-   "extrem_et": "2026-12-01 14:00",
+   "start_et": "2026-11-30 10:00",
+   "extrem_et": "2026-12-02 06:00",
    "extrem_unbestaetigt": true,
-   "uebersprungene_ranges": [
-    {
-     "von": 6982.5,
-     "bis": 7313.25,
-     "equilibrium": 7147.88,
-     "grund": "bis Equilibrium rebalanced -> verbraucht (Tag 11)"
-    }
-   ]
+   "uebersprungene_ranges": []
   },
   "range_ote_1w": {
    "leg": "bullish",
@@ -3885,7 +4189,7 @@
    "ote_von": 5475.76,
    "ote_bis": 5996.89,
    "golden_pocket": 5736.32,
-   "preis_bei_prozent": 83.6,
+   "preis_bei_prozent": 84.7,
    "preis_in": "premium",
    "start_et": "2025-04-06 18:00",
    "extrem_et": "2026-10-04 18:00",
@@ -3932,7 +4236,7 @@
    "ote_von": 6282.54,
    "ote_bis": 6630.07,
    "golden_pocket": 6456.3,
-   "preis_bei_prozent": 75.4,
+   "preis_bei_prozent": 77.1,
    "preis_in": "premium",
    "start_et": "2025-05-29 18:00",
    "extrem_et": "2026-10-05 18:00",
@@ -4661,7 +4965,10 @@
     "et": "2026-12-01 22:00",
     "unmediated": false,
     "erster_tap_et": "2026-12-02 02:00",
-    "ifvg": false
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 06:00",
+    "ifvg_abstand_pkt": 16.75,
+    "ifvg_knapp": false
    }
   ],
   "fvg_1h": [
@@ -4784,19 +5091,6 @@
     "unmediated": true,
     "erster_tap_et": null,
     "ifvg": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 7196.5,
-    "bis": 7200.75,
-    "mitte": 7198.62,
-    "et": "2026-11-24 13:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-24 14:00",
-    "ifvg": true,
-    "ifvg_et": "2026-11-24 14:00",
-    "ifvg_abstand_pkt": 3.5,
-    "ifvg_knapp": false
    },
    {
     "richtung": "bearish",
@@ -4934,6 +5228,19 @@
     "et": "2026-12-01 22:00",
     "unmediated": false,
     "erster_tap_et": "2026-12-02 03:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 06:00",
+    "ifvg_abstand_pkt": 9.75,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7389.0,
+    "bis": 7391.25,
+    "mitte": 7390.12,
+    "et": "2026-12-02 04:00",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 05:00",
     "ifvg": false
    }
   ],
@@ -5029,84 +5336,6 @@
     "ifvg": false
    },
    {
-    "richtung": "bearish",
-    "von": 7337.25,
-    "bis": 7338.5,
-    "mitte": 7337.88,
-    "et": "2026-11-30 08:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 09:00",
-    "ifvg": true,
-    "ifvg_et": "2026-11-30 09:00",
-    "ifvg_abstand_pkt": 7.75,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 7359.75,
-    "bis": 7362.5,
-    "mitte": 7361.12,
-    "et": "2026-11-30 13:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 13:30",
-    "ifvg": true,
-    "ifvg_et": "2026-11-30 13:30",
-    "ifvg_abstand_pkt": 6.25,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 7359.0,
-    "bis": 7365.0,
-    "mitte": 7362.0,
-    "et": "2026-11-30 18:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 19:00",
-    "ifvg": true,
-    "ifvg_et": "2026-11-30 20:00",
-    "ifvg_abstand_pkt": 2.0,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 7366.25,
-    "bis": 7367.0,
-    "mitte": 7366.62,
-    "et": "2026-11-30 21:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-11-30 22:30",
-    "ifvg": true,
-    "ifvg_et": "2026-11-30 23:00",
-    "ifvg_abstand_pkt": 0.5,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bearish",
-    "von": 7371.5,
-    "bis": 7371.75,
-    "mitte": 7371.62,
-    "et": "2026-11-30 23:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 02:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 02:30",
-    "ifvg_abstand_pkt": 5.25,
-    "ifvg_knapp": false
-   },
-   {
-    "richtung": "bullish",
-    "von": 7381.25,
-    "bis": 7385.75,
-    "mitte": 7383.5,
-    "et": "2026-12-01 06:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 09:00",
-    "ifvg_abstand_pkt": 0.25,
-    "ifvg_knapp": true
-   },
-   {
     "richtung": "bullish",
     "von": 7387.5,
     "bis": 7397.25,
@@ -5147,13 +5376,29 @@
    },
    {
     "richtung": "bearish",
+    "von": 7414.0,
+    "bis": 7415.0,
+    "mitte": 7414.5,
+    "et": "2026-12-01 18:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-01 19:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 07:00",
+    "ifvg_abstand_pkt": 2.5,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bearish",
     "von": 7402.25,
     "bis": 7403.5,
     "mitte": 7402.88,
     "et": "2026-12-01 21:30",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 04:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 06:00",
+    "ifvg_abstand_pkt": 1.0,
+    "ifvg_knapp": false
    },
    {
     "richtung": "bearish",
@@ -5166,6 +5411,68 @@
     "ifvg": true,
     "ifvg_et": "2026-12-01 23:00",
     "ifvg_abstand_pkt": 1.25,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7388.5,
+    "bis": 7390.0,
+    "mitte": 7389.25,
+    "et": "2026-12-02 03:30",
+    "unmediated": true,
+    "erster_tap_et": null,
+    "ifvg": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7401.5,
+    "bis": 7404.0,
+    "mitte": 7402.75,
+    "et": "2026-12-02 06:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:00",
+    "ifvg_abstand_pkt": 3.75,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7405.75,
+    "bis": 7408.25,
+    "mitte": 7407.0,
+    "et": "2026-12-02 07:00",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 1.0,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7414.5,
+    "bis": 7415.5,
+    "mitte": 7415.0,
+    "et": "2026-12-02 07:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 08:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 9.75,
+    "ifvg_knapp": false
+   },
+   {
+    "richtung": "bullish",
+    "von": 7423.25,
+    "bis": 7427.0,
+    "mitte": 7425.12,
+    "et": "2026-12-02 08:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 18.5,
     "ifvg_knapp": false
    }
   ],
@@ -5236,126 +5543,17 @@
     "leg_start_et": "2026-11-25 09:45"
    },
    {
-    "richtung": "bullish",
-    "von": 7366.75,
-    "bis": 7368.5,
-    "mitte": 7367.62,
-    "et": "2026-12-01 03:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 04:45",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 10:00",
-    "ifvg_abstand_pkt": 2.5,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 11:00"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7377.5,
-    "bis": 7382.5,
-    "mitte": 7380.0,
-    "et": "2026-12-01 05:45",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:15",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 09:00",
-    "ifvg_abstand_pkt": 0.5,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 16:00"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7385.0,
-    "bis": 7385.75,
-    "mitte": 7385.38,
-    "et": "2026-12-01 06:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 08:00",
-    "ifvg_abstand_pkt": 0.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 16:00"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7387.5,
-    "bis": 7395.5,
-    "mitte": 7391.5,
-    "et": "2026-12-01 06:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 07:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 08:00",
-    "ifvg_abstand_pkt": 2.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-30 16:00"
-   },
-   {
     "richtung": "bearish",
-    "von": 7388.75,
-    "bis": 7392.25,
-    "mitte": 7390.5,
-    "et": "2026-12-01 08:15",
+    "von": 7408.75,
+    "bis": 7409.0,
+    "mitte": 7408.88,
+    "et": "2026-12-01 20:30",
     "unmediated": false,
-    "erster_tap_et": "2026-12-01 08:45",
+    "erster_tap_et": "2026-12-01 20:45",
     "ifvg": true,
-    "ifvg_et": "2026-12-01 09:45",
-    "ifvg_abstand_pkt": 13.75,
+    "ifvg_et": "2026-12-02 06:45",
+    "ifvg_abstand_pkt": 4.25,
     "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 06:30"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7382.0,
-    "bis": 7384.75,
-    "mitte": 7383.38,
-    "et": "2026-12-01 09:45",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 10:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 10:00",
-    "ifvg_abstand_pkt": 17.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 01:15"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7382.25,
-    "bis": 7384.75,
-    "mitte": 7383.5,
-    "et": "2026-12-01 10:15",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 10:30",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 10:30",
-    "ifvg_abstand_pkt": 21.5,
-    "ifvg_knapp": false,
-    "gesponsort": true,
-    "sponsor": "Sweep 30m ITH 7408.0 (7408.0)",
-    "leg_start_et": "2026-12-01 09:45"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7413.5,
-    "bis": 7416.75,
-    "mitte": 7415.12,
-    "et": "2026-12-01 18:00",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 18:30",
-    "ifvg": false,
     "gesponsort": false,
     "sponsor": null,
     "leg_start_et": "2026-12-01 15:45"
@@ -5411,80 +5609,111 @@
     "bis": 7391.0,
     "mitte": 7389.75,
     "et": "2026-12-02 03:15",
-    "unmediated": true,
-    "erster_tap_et": null,
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 03:30",
     "ifvg": false,
     "gesponsort": false,
     "sponsor": null,
     "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7403.5,
+    "bis": 7404.0,
+    "mitte": 7403.75,
+    "et": "2026-12-02 06:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:15",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:15",
+    "ifvg_abstand_pkt": 5.75,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7405.75,
+    "bis": 7407.75,
+    "mitte": 7406.75,
+    "et": "2026-12-02 06:45",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:15",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:15",
+    "ifvg_abstand_pkt": 1.0,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7414.5,
+    "bis": 7415.5,
+    "mitte": 7415.0,
+    "et": "2026-12-02 07:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 08:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:15",
+    "ifvg_abstand_pkt": 9.75,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7420.75,
+    "bis": 7427.0,
+    "mitte": 7423.88,
+    "et": "2026-12-02 08:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:00",
+    "ifvg_abstand_pkt": 0.25,
+    "ifvg_knapp": true,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 02:00"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7418.75,
+    "bis": 7420.0,
+    "mitte": 7419.38,
+    "et": "2026-12-02 09:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 4.5,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7407.25,
+    "bis": 7415.75,
+    "mitte": 7411.5,
+    "et": "2026-12-02 10:30",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 10:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:00",
+    "ifvg_abstand_pkt": 7.25,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
    }
   ],
   "fvg_5m": [
-   {
-    "richtung": "bullish",
-    "von": 7032.25,
-    "bis": 7038.25,
-    "mitte": 7035.25,
-    "et": "2026-11-25 12:00",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7048.75,
-    "bis": 7063.5,
-    "mitte": 7056.12,
-    "et": "2026-11-25 12:05",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7067.25,
-    "bis": 7087.0,
-    "mitte": 7077.12,
-    "et": "2026-11-25 12:10",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7106.75,
-    "bis": 7108.75,
-    "mitte": 7107.75,
-    "et": "2026-11-25 12:35",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7112.5,
-    "bis": 7116.5,
-    "mitte": 7114.5,
-    "et": "2026-11-25 12:40",
-    "unmediated": true,
-    "erster_tap_et": null,
-    "ifvg": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-11-25 09:45"
-   },
    {
     "richtung": "bullish",
     "von": 7375.25,
@@ -5497,150 +5726,6 @@
     "gesponsort": false,
     "sponsor": null,
     "leg_start_et": "2026-12-01 10:15"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7392.0,
-    "bis": 7393.25,
-    "mitte": 7392.62,
-    "et": "2026-12-01 22:20",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 22:25",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 23:00",
-    "ifvg_abstand_pkt": 1.5,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 16:40"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7388.5,
-    "bis": 7389.0,
-    "mitte": 7388.75,
-    "et": "2026-12-01 22:35",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 22:40",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 22:50",
-    "ifvg_abstand_pkt": 3.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 16:40"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7389.25,
-    "bis": 7391.5,
-    "mitte": 7390.38,
-    "et": "2026-12-01 22:55",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 23:05",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 00:45",
-    "ifvg_abstand_pkt": 3.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7392.25,
-    "bis": 7393.0,
-    "mitte": 7392.62,
-    "et": "2026-12-01 23:25",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-01 23:40",
-    "ifvg": true,
-    "ifvg_et": "2026-12-01 23:55",
-    "ifvg_abstand_pkt": 1.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bullish",
-    "von": 7393.5,
-    "bis": 7393.75,
-    "mitte": 7393.62,
-    "et": "2026-12-02 00:30",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 00:35",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 00:35",
-    "ifvg_abstand_pkt": 2.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 22:35"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7392.0,
-    "bis": 7393.75,
-    "mitte": 7392.88,
-    "et": "2026-12-02 00:40",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 03:00",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:00",
-    "ifvg_abstand_pkt": 1.0,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 20:05"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7390.75,
-    "bis": 7391.0,
-    "mitte": 7390.88,
-    "et": "2026-12-02 00:45",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 01:10",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:00",
-    "ifvg_abstand_pkt": 3.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 20:05"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7388.25,
-    "bis": 7389.5,
-    "mitte": 7388.88,
-    "et": "2026-12-02 00:50",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 00:55",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 01:25",
-    "ifvg_abstand_pkt": 0.75,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 20:05"
-   },
-   {
-    "richtung": "bearish",
-    "von": 7387.75,
-    "bis": 7388.5,
-    "mitte": 7388.12,
-    "et": "2026-12-02 01:35",
-    "unmediated": false,
-    "erster_tap_et": "2026-12-02 01:40",
-    "ifvg": true,
-    "ifvg_et": "2026-12-02 03:00",
-    "ifvg_abstand_pkt": 6.25,
-    "ifvg_knapp": false,
-    "gesponsort": false,
-    "sponsor": null,
-    "leg_start_et": "2026-12-01 20:45"
    },
    {
     "richtung": "bullish",
@@ -5657,16 +5742,189 @@
    },
    {
     "richtung": "bullish",
-    "von": 7388.5,
-    "bis": 7394.25,
-    "mitte": 7391.38,
-    "et": "2026-12-02 03:05",
+    "von": 7429.5,
+    "bis": 7432.5,
+    "mitte": 7431.0,
+    "et": "2026-12-02 08:35",
     "unmediated": false,
-    "erster_tap_et": "2026-12-02 03:15",
+    "erster_tap_et": "2026-12-02 08:40",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 08:45",
+    "ifvg_abstand_pkt": 0.75,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 03:50"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7427.5,
+    "bis": 7431.25,
+    "mitte": 7429.38,
+    "et": "2026-12-02 09:05",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:50",
+    "ifvg_abstand_pkt": 0.75,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7424.25,
+    "bis": 7426.25,
+    "mitte": 7425.25,
+    "et": "2026-12-02 09:10",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 2.75,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7421.5,
+    "bis": 7424.0,
+    "mitte": 7422.75,
+    "et": "2026-12-02 09:15",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:45",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 5.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7417.0,
+    "bis": 7420.0,
+    "mitte": 7418.5,
+    "et": "2026-12-02 09:20",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 9.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7414.0,
+    "bis": 7416.0,
+    "mitte": 7415.0,
+    "et": "2026-12-02 09:25",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:30",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 09:45",
+    "ifvg_abstand_pkt": 13.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7407.5,
+    "bis": 7407.75,
+    "mitte": 7407.62,
+    "et": "2026-12-02 09:45",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 10:15",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:20",
+    "ifvg_abstand_pkt": 10.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "1h-FVG 7389.0-7391.25",
+    "leg_start_et": "2026-12-02 05:20"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7410.5,
+    "bis": 7425.75,
+    "mitte": 7418.12,
+    "et": "2026-12-02 09:50",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 09:55",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 10:15",
+    "ifvg_abstand_pkt": 2.0,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "1h-FVG 7389.0-7391.25",
+    "leg_start_et": "2026-12-02 05:20"
+   },
+   {
+    "richtung": "bearish",
+    "von": 7415.5,
+    "bis": 7415.75,
+    "mitte": 7415.62,
+    "et": "2026-12-02 10:20",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 11:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 11:05",
+    "ifvg_abstand_pkt": 4.25,
+    "ifvg_knapp": false,
+    "gesponsort": true,
+    "sponsor": "Sweep relative EQH 7436.5 (7436.5)",
+    "leg_start_et": "2026-12-02 08:30"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7413.0,
+    "bis": 7414.5,
+    "mitte": 7413.75,
+    "et": "2026-12-02 11:50",
+    "unmediated": false,
+    "erster_tap_et": "2026-12-02 12:00",
+    "ifvg": true,
+    "ifvg_et": "2026-12-02 12:00",
+    "ifvg_abstand_pkt": 1.0,
+    "ifvg_knapp": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 09:40"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7416.0,
+    "bis": 7416.25,
+    "mitte": 7416.12,
+    "et": "2026-12-02 12:25",
+    "unmediated": true,
+    "erster_tap_et": null,
     "ifvg": false,
     "gesponsort": false,
     "sponsor": null,
-    "leg_start_et": "2026-12-02 02:10"
+    "leg_start_et": "2026-12-02 09:40"
+   },
+   {
+    "richtung": "bullish",
+    "von": 7417.0,
+    "bis": 7420.5,
+    "mitte": 7418.75,
+    "et": "2026-12-02 12:30",
+    "unmediated": true,
+    "erster_tap_et": null,
+    "ifvg": false,
+    "gesponsort": false,
+    "sponsor": null,
+    "leg_start_et": "2026-12-02 09:40"
    }
   ],
   "ith_itl": [
@@ -6120,20 +6378,6 @@
     "bruch_zeit_et": "2026-11-27 12:00"
    },
    {
-    "art": "1h ITL",
-    "preis": 7062.25,
-    "aus_fvg": [
-     7086.5,
-     7100.75
-    ],
-    "fvg_breite": 14.25,
-    "tap_et": "2026-11-25 08:00",
-    "extrem_in_tap_kerze": true,
-    "et": "2026-11-25 08:00",
-    "status": "body_close",
-    "bruch_zeit_et": "2026-11-25 10:00"
-   },
-   {
     "art": "1h ITH",
     "preis": 7214.0,
     "aus_fvg": [
@@ -6204,6 +6448,20 @@
     "bruch_zeit_et": "2026-12-01 10:00"
    },
    {
+    "art": "1h ITH",
+    "preis": 7403.0,
+    "aus_fvg": [
+     7389.0,
+     7391.25
+    ],
+    "fvg_breite": 2.25,
+    "tap_et": "2026-12-02 05:00",
+    "extrem_in_tap_kerze": false,
+    "et": "2026-12-02 04:00",
+    "status": "body_close",
+    "bruch_zeit_et": "2026-12-02 06:00"
+   },
+   {
     "art": "30m ITH",
     "preis": 7434.75,
     "aus_fvg": [
@@ -6242,34 +6500,6 @@
     "et": "2026-11-23 10:30",
     "status": "body_close",
     "bruch_zeit_et": "2026-11-27 12:30"
-   },
-   {
-    "art": "30m ITL",
-    "preis": 7100.75,
-    "aus_fvg": [
-     7126.5,
-     7150.75
-    ],
-    "fvg_breite": 24.25,
-    "tap_et": "2026-11-25 05:00",
-    "extrem_in_tap_kerze": false,
-    "et": "2026-11-25 04:30",
-    "status": "body_close",
-    "bruch_zeit_et": "2026-11-25 06:00"
-   },
-   {
-    "art": "30m ITL",
-    "preis": 7065.75,
-    "aus_fvg": [
-     7086.5,
-     7088.0
-    ],
-    "fvg_breite": 1.5,
-    "tap_et": "2026-11-25 08:00",
-    "extrem_in_tap_kerze": true,
-    "et": "2026-11-25 08:00",
-    "status": "body_close",
-    "bruch_zeit_et": "2026-11-25 09:00"
    },
    {
     "art": "30m ITH",
@@ -6368,27 +6598,36 @@
     "et": "2026-12-01 18:30",
     "status": "body_close",
     "bruch_zeit_et": "2026-12-01 21:00"
+   },
+   {
+    "art": "30m ITL",
+    "preis": 7380.5,
+    "aus_fvg": [
+     7402.25,
+     7403.5
+    ],
+    "fvg_breite": 1.25,
+    "tap_et": "2026-12-02 04:00",
+    "extrem_in_tap_kerze": false,
+    "et": "2026-12-02 02:00",
+    "status": "unberuehrt"
+   },
+   {
+    "art": "30m ITH",
+    "preis": 7429.5,
+    "aus_fvg": [
+     7414.5,
+     7415.5
+    ],
+    "fvg_breite": 1.0,
+    "tap_et": "2026-12-02 08:00",
+    "extrem_in_tap_kerze": true,
+    "et": "2026-12-02 08:00",
+    "status": "body_close",
+    "bruch_zeit_et": "2026-12-02 08:30"
    }
   ],
   "rejection_blocks_30m": [
-   {
-    "richtung": "bearish",
-    "level": "30m-FVG 7161.75-7163.0 (Oberkante)",
-    "level_preis": 7163.0,
-    "von": 7159.25,
-    "bis": 7171.0,
-    "mitte": 7165.12,
-    "et": "2026-11-25 01:00"
-   },
-   {
-    "richtung": "bullish",
-    "level": "4h-FVG 7052.5-7067.25 (Oberkante)",
-    "level_preis": 7067.25,
-    "von": 7065.75,
-    "bis": 7082.75,
-    "mitte": 7074.25,
-    "et": "2026-11-25 08:00"
-   },
    {
     "richtung": "bullish",
     "level": "1h-FVG 6987.25-6992.0 (Oberkante)",
@@ -6424,33 +6663,51 @@
     "bis": 7411.0,
     "mitte": 7405.75,
     "et": "2026-12-01 11:00"
+   },
+   {
+    "richtung": "bearish",
+    "level": "30m-FVG 7402.25-7403.5 (Unterkante)",
+    "level_preis": 7402.25,
+    "von": 7394.75,
+    "bis": 7403.0,
+    "mitte": 7398.88,
+    "et": "2026-12-02 04:00"
+   },
+   {
+    "richtung": "bearish",
+    "level": "relative EQH 7436.5",
+    "level_preis": 7436.5,
+    "von": 7432.0,
+    "bis": 7438.25,
+    "mitte": 7435.12,
+    "et": "2026-12-02 08:30"
    }
   ],
   "devil_marks_30m": [
    {
     "seite": "unten",
-    "preis": 7390.75,
-    "et": "2026-12-01 23:30"
+    "preis": 7387.75,
+    "et": "2026-12-02 03:00"
    },
    {
     "seite": "oben",
-    "preis": 7395.5,
-    "et": "2026-12-02 00:00"
+    "preis": 7400.25,
+    "et": "2026-12-02 05:00"
    },
    {
     "seite": "oben",
-    "preis": 7390.25,
-    "et": "2026-12-02 01:30"
-   },
-   {
-    "seite": "oben",
-    "preis": 7388.5,
-    "et": "2026-12-02 02:30"
+    "preis": 7401.5,
+    "et": "2026-12-02 05:30"
    },
    {
     "seite": "unten",
-    "preis": 7387.75,
-    "et": "2026-12-02 03:00"
+    "preis": 7404.0,
+    "et": "2026-12-02 06:30"
+   },
+   {
+    "seite": "oben",
+    "preis": 7422.5,
+    "et": "2026-12-02 12:00"
    }
   ],
   "equal_levels_1h": [
@@ -6463,12 +6720,20 @@
     "et": "2026-11-17 07:00"
    },
    {
-    "art": "relative EQH",
-    "exakt": false,
-    "preis": 7436.5,
-    "abstand": 4.0,
+    "art": "EQH",
+    "exakt": true,
+    "preis": 7438.25,
+    "abstand": 0.0,
     "anzahl": 2,
-    "et": "2026-11-19 09:00"
+    "et": "2026-12-02 09:00"
+   },
+   {
+    "art": "relative EQL",
+    "exakt": false,
+    "preis": 7380.5,
+    "abstand": 3.75,
+    "anzahl": 2,
+    "et": "2026-12-02 02:00"
    }
   ],
   "nwog": {
@@ -6509,16 +6774,24 @@
    {
     "von": 7410.25,
     "bis": 7416.5,
-    "gefuellt": false,
+    "gefuellt": true,
     "datum": "2026-12-02"
    }
   ],
-  "vwap": 7397.3,
+  "vwap": 7412.3,
   "market_condition": {
-   "fvgs_letzte_60_bars": 10,
+   "fvgs_letzte_60_bars": 11,
    "bewertung": "gut"
   },
   "data_levels": [
+   {
+    "termin": "FOMC Meeting Minutes",
+    "zeit_et": "2026-11-18 14:00",
+    "data_high": 7367.5,
+    "data_low": 7336.5,
+    "data_high_status": "body_close",
+    "data_low_status": "body_close"
+   },
    {
     "termin": "Core PCE Price Index m/m",
     "zeit_et": "2026-11-25 08:30",
@@ -6549,9 +6822,9 @@
      "hat_manipuliert": false
     },
     "london": {
-     "beendet": false,
+     "beendet": true,
      "start_et": "2026-12-02 02:00",
-     "ende_et": "2026-12-02 03:35",
+     "ende_et": "2026-12-02 05:55",
      "sweeps": [],
      "fvg_taps": [
       {
@@ -6569,29 +6842,59 @@
        "bis": 7403.5,
        "et": "2026-12-02 03:00",
        "seite": "high"
+      },
+      {
+       "zone": "30m-FVG 7402.25-7403.5",
+       "tf": "30m",
+       "von": 7402.25,
+       "bis": 7403.5,
+       "et": "2026-12-02 04:10",
+       "seite": "high"
       }
      ],
      "richtung": "nach oben",
      "hat_manipuliert": true
     },
-    "ny_am": null
+    "ny_am": {
+     "beendet": true,
+     "start_et": "2026-12-02 09:30",
+     "ende_et": "2026-12-02 10:55",
+     "sweeps": [
+      {
+       "level": "relative EQH 7436.5",
+       "preis": 7436.5,
+       "seite": "high",
+       "et": "2026-12-02 09:55",
+       "level_seit_et": "2026-11-19 12:00"
+      }
+     ],
+     "fvg_taps": [],
+     "richtung": "nach oben",
+     "hat_manipuliert": true
+    }
    },
    "hat_manipuliert": true
   },
   "daily_profile": {
-   "profil": "2: London Reversal + NY Continuation (London hat in ein HTF Key Level manipuliert und das Tageshoch/-tief gebildet) - London laeuft noch",
+   "profil": "2: London Reversal + NY Continuation (London hat in ein HTF Key Level manipuliert und das Tageshoch/-tief gebildet)",
    "london_hat_asia_gesweept": true,
    "london_hat_htf_key_level_getappt": [
     "4h-FVG 7398.0-7407.75",
-    "1h-FVG 7398.0-7403.5"
+    "1h-FVG 7398.0-7403.5",
+    "30m-FVG 7402.25-7403.5"
    ],
    "london_bildet_tageshoch": false,
    "london_bildet_tagestief": true,
    "london_stark": false,
    "asia_spanne": 31.25,
-   "london_spanne": 21.5,
+   "london_spanne": 22.5,
    "london_median_spanne": 36.25,
-   "ny_am_bisher": null
+   "ny_am_bisher": {
+    "high": 7438.25,
+    "low": 7393.0,
+    "open": 7404.5,
+    "close": 7413.0
+   }
   },
   "fetch_warnung": {
    "fehlende_kerzen": {
@@ -6633,7 +6936,81 @@
  },
  "nq_vs_es": {
   "smt": [],
-  "true_manipulation": [],
+  "true_manipulation": [
+   {
+    "session": "ny_am",
+    "beendet": true,
+    "nq_session": {
+     "beendet": true,
+     "start_et": "2026-12-02 09:30",
+     "ende_et": "2026-12-02 10:55",
+     "sweeps": [
+      {
+       "level": "asia_high",
+       "preis": 27540.5,
+       "seite": "high",
+       "et": "2026-12-02 09:50",
+       "level_seit_et": "2026-12-02 00:00"
+      },
+      {
+       "level": "relative EQL 27243.25",
+       "preis": 27243.25,
+       "seite": "low",
+       "et": "2026-12-02 10:25",
+       "level_seit_et": "2026-12-02 08:00"
+      }
+     ],
+     "fvg_taps": [
+      {
+       "zone": "1h-FVG 27298.75-27336.5",
+       "tf": "1h",
+       "von": 27298.75,
+       "bis": 27336.5,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      },
+      {
+       "zone": "30m-FVG 27298.25-27314.75",
+       "tf": "30m",
+       "von": 27298.25,
+       "bis": 27314.75,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      },
+      {
+       "zone": "30m-FVG 27325.75-27336.5",
+       "tf": "30m",
+       "von": 27325.75,
+       "bis": 27336.5,
+       "et": "2026-12-02 09:35",
+       "seite": "low"
+      }
+     ],
+     "richtung": "beide",
+     "hat_manipuliert": true
+    },
+    "es_session": {
+     "beendet": true,
+     "start_et": "2026-12-02 09:30",
+     "ende_et": "2026-12-02 10:55",
+     "sweeps": [
+      {
+       "level": "relative EQH 7436.5",
+       "preis": 7436.5,
+       "seite": "high",
+       "et": "2026-12-02 09:55",
+       "level_seit_et": "2026-11-19 12:00"
+      }
+     ],
+     "fvg_taps": [],
+     "richtung": "nach oben",
+     "hat_manipuliert": true
+    },
+    "gleiche_levels": [],
+    "gleiche_richtung": false,
+    "definition": "Tag 24 + Tag 19: beide Pairs manipulieren (Sweep eines Key Levels ODER Tap in eine unmediated HTF-FVG) in derselben Session desselben Handelstags."
+   }
+  ],
   "beide_gebrochen": [
    {
     "level": "pwh",
@@ -6641,25 +7018,138 @@
     "es": "body_close"
    },
    {
+    "level": "asia_high",
+    "nq": "sweep",
+    "es": "body_close"
+   },
+   {
     "level": "asia_low",
+    "nq": "body_close",
+    "es": "body_close"
+   },
+   {
+    "level": "london_high",
     "nq": "body_close",
     "es": "body_close"
    }
   ],
-  "divergenz_kein_smt": [],
+  "divergenz_kein_smt": [
+   {
+    "level": "pdh",
+    "nq": "unberuehrt",
+    "es": "body_close",
+    "warum_kein_smt": "Tag 13: SMT ist eine Sweep-Divergenz (nur Wick). Ein Body Close ist ein Bruch, keine Manipulation."
+   }
+  ],
   "messbasis": "5m-Kerzen (status_5m)"
  },
  "daily_profile": {
-  "profil": "noch nicht bestimmbar - London laeuft noch, bisher keine Manipulation in ein HTF Key Level",
-  "london_hat_asia_gesweept": true
+  "profil": "1: London/Asia Accumulation -> NY Manipulation & Distribution (London seitwaerts ohne Manipulation, vorlaeufig bis NY AM)",
+  "london_hat_asia_gesweept": true,
+  "london_hat_htf_key_level_getappt": [],
+  "london_bildet_tageshoch": false,
+  "london_bildet_tagestief": true,
+  "london_stark": false,
+  "asia_spanne": 267.0,
+  "london_spanne": 127.0,
+  "london_median_spanne": 237.5,
+  "ny_am_bisher": {
+   "high": 27553.0,
+   "low": 27239.0,
+   "open": 27383.5,
+   "close": 27384.5
+  }
  },
  "po3_heute": {
   "open": 27481.0,
-  "high": 27544.25,
+  "high": 27553.0,
   "low": 27233.75,
-  "aktuell": 27298.25,
-  "hoch_zeit_et": "2026-12-01 19:55",
+  "aktuell": 27504.5,
+  "hoch_zeit_et": "2026-12-02 09:55",
   "tief_zeit_et": "2026-12-02 02:10",
-  "form": "OHLC (bearische Manipulation zuerst nach oben)"
+  "form": "OLHC (bullische Manipulation zuerst nach unten)",
+  "stacked": {
+   "kerzen": [
+    {
+     "kerze": "09:30",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "1h-FVG 27298.75-27336.5",
+      "30m-FVG 27298.25-27314.75",
+      "30m-FVG 27325.75-27336.5"
+     ],
+     "getappt_details": [
+      {
+       "level": "1h-FVG 27298.75-27336.5",
+       "tf": "1h",
+       "von": 27298.75,
+       "bis": 27336.5
+      },
+      {
+       "level": "30m-FVG 27298.25-27314.75",
+       "tf": "30m",
+       "von": 27298.25,
+       "bis": 27314.75
+      },
+      {
+       "level": "30m-FVG 27325.75-27336.5",
+       "tf": "30m",
+       "von": 27325.75,
+       "bis": 27336.5
+      }
+     ]
+    },
+    {
+     "kerze": "09:45",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "asia_high",
+      "30m ITH 27467.25"
+     ],
+     "getappt_details": [
+      {
+       "level": "asia_high",
+       "preis": 27540.5
+      },
+      {
+       "level": "30m ITH 27467.25",
+       "preis": 27467.25
+      }
+     ]
+    },
+    {
+     "kerze": "10:00",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:15",
+     "hat_manipuliert": true,
+     "getappte_key_level": [
+      "relative EQL 27243.25"
+     ],
+     "getappt_details": [
+      {
+       "level": "relative EQL 27243.25",
+       "preis": 27243.25
+      }
+     ]
+    },
+    {
+     "kerze": "10:30",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    },
+    {
+     "kerze": "10:45",
+     "hat_manipuliert": false,
+     "getappte_key_level": [],
+     "getappt_details": []
+    }
+   ],
+   "fazit": "Die erste NY-AM-Kerze (09:30) hat selbst manipuliert - kein Stacked PO3 noetig."
+  }
  }
 }
